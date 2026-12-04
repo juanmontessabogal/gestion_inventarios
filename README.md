@@ -2,6 +2,8 @@
 
 Este proyecto de gestión de inventarios tiene como objetivo proporcionar una plataforma simple y eficiente para administrar los productos y existencias de una empresa, incluyendo la gestión de categorías.
 
+**Stack:** Java · Spring Boot 3 (Web, Data JPA) · MySQL · H2 para pruebas · React 18 · Docker · GitHub Actions (CI del backend y del frontend, CD con imagen en Docker Hub).
+
 ## Equipo
 
 - Juan Montes Sabogal
@@ -22,11 +24,21 @@ Este proyecto de gestión de inventarios tiene como objetivo proporcionar una pl
 1. Clona este repositorio en tu máquina local:
 
    ```bash
-   git clone https://github.com/juanmonsab/gestion_inventarios.git
+   git clone https://github.com/juanmontessabogal/gestion_inventarios.git
+   ```
 
-2. Ejecuta el archivo build.gradle
-3. Ejecuta el archivo GestionInventariosApplication
-4. Para realizar peticiones puedes utilizar una herramienta como Postman. Aquí hay un ejemplo de cómo podrías hacerlo:
+2. Configura la base de datos con variables de entorno (sin ellas usa MySQL local en `localhost:3306`):
+
+   ```bash
+   DB_URL=jdbc:mysql://localhost:3306/gestion_inventarios
+   DB_USERNAME=root
+   DB_PASSWORD=tu_contraseña
+   ```
+
+   El esquema está en `Local Database/gestion_inventarios.sql`.
+3. Ejecuta el archivo build.gradle
+4. Ejecuta el archivo GestionInventariosApplication
+5. Para realizar peticiones puedes utilizar una herramienta como Postman. Aquí hay un ejemplo de cómo podrías hacerlo:
 
    **Agregar un Producto:**
    
